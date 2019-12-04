@@ -1,0 +1,1 @@
+![Sequence Diagram](https://github.com/schuman-aaron/JSONJavaLoggerConsoleApplication/blob/master/Diagrams/JSON%20Java%20Logger%20Console%20Application-Sequence%20Diagram.png)

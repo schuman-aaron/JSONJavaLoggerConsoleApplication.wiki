@@ -1,1 +1,1 @@
-![UML Diagram](https://github.com/schuman-aaron/RepositoryDiagrams/blob/master/JSONJavaLoggerConsoleApplicationProject/JSON Java Logger Console Application-UML Diagram.png)
+![UML Diagram](https://github.com/schuman-aaron/RepositoryDiagrams/blob/master/JSONJavaLoggerConsoleApplicationProject/JSON%20Java%20Logger%20Console%20Application-UML%20Diagram.png?raw=true)
